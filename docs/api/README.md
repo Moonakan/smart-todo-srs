@@ -19,8 +19,8 @@
 
 ## Postman файлы
 
-- [Коллекция Postman](./Collection_Organizer_API.postman_collection.json)
-- [Окружение Postman](./Collection_Organizer_Mock.postman_environment.json)
+- [Коллекция Postman](postman/Collection_Organizer_API.postman_collection.json.json)
+- [Окружение Postman](postman/Collection_Organizer_Mock.postman_environment.json.json)
 
 Коллекция содержит 3 папки, **6 основных запросов и 13 сохранённых Examples**.
 
