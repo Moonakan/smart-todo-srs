@@ -13,7 +13,7 @@
 
 ## Mock Server URL
 
-**URL:** `[https://YOUR-MOCK-ID.mock.pstmn.io](https://b0b0ff3f-5caa-46df-994f-a71758ccada3.mock.pstmn.io)`
+**URL:** (https://b0b0ff3f-5caa-46df-994f-a71758ccada3.mock.pstmn.io)
 
 После создания Mock Server в своём аккаунте Postman **обязательно замените этот пример своим реальным URL**. В импортированном Environment переменная `base_url` должна содержать тот же адрес (без `/` в конце).
 
